@@ -1,0 +1,6 @@
+requests
+firebase-admin
+python-dotenv
+numpy
+pandas
+torch
